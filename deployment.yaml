@@ -4,6 +4,8 @@ metadata:
   name: python-hello-world
 spec:
   replicas: 3
+  strategy:
+    type: Recreate
   selector:
     matchLabels:
       app: hello-world
@@ -14,4 +16,4 @@ spec:
     spec:
       containers:
         - name: python-hello-world
-          image: dhananjaya24/python-hello-world 
+          image: dhananjaya24/python-hello-world:v2 
